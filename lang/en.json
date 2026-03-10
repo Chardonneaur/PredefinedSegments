@@ -1,0 +1,19 @@
+{
+    "PredefinedSegments": {
+        "SectionTitle": "Predefined segments",
+        "PurchasedSomething": "Purchased something",
+        "PurchasedSomethingHelp": "Visitors who completed an ecommerce order.",
+        "ConvertedAGoal": "Converted a goal",
+        "ConvertedAGoalHelp": "Visits that converted at least one goal.",
+        "DirectReferrer": "Direct referrer",
+        "DirectReferrerHelp": "Visits that started without an external referrer.",
+        "UsedSearch": "Used search",
+        "UsedSearchHelp": "Visits that used your site's internal search.",
+        "MobileVisitors": "Mobile visitors",
+        "MobileVisitorsHelp": "Visitors using a smartphone, tablet, phablet, or feature phone.",
+        "NewVisitors": "New visitors",
+        "NewVisitorsHelp": "Visitors recognized as new.",
+        "ReturningVisitors": "Returning visitors",
+        "ReturningVisitorsHelp": "Visitors recognized as returning or returning customers."
+    }
+}
